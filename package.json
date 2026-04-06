@@ -1,0 +1,24 @@
+{
+  "name": "youtube-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for YouTube transcripts and video metadata",
+  "type": "module",
+  "main": "./build/index.js",
+  "bin": {
+    "youtube-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js",
+    "dev": "tsc --watch"
+  },
+  "files": ["build"],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "youtube-transcript-plus": "^2.0.0",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.2",
+    "typescript": "^5.8.3"
+  }
+}
